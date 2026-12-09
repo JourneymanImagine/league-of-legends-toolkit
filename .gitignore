@@ -1,0 +1,7 @@
+# 6crb-bab66b
+*.log
+target/
+coverage/
+Thumbs.db
+node_modules/
+# gd9s-e228
